@@ -1,2 +1,3 @@
 # My PhD work
-## author: Robert DeNiro
+## author: Katia Bulekova
+date: December 3, 2026

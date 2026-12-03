@@ -1,2 +1,5 @@
 # My PhD work
-## author: Katerina
+## author: Katia Bulekova
+date: December 3, 2026
+Boston University
+

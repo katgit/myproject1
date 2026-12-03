@@ -1,2 +1,2 @@
 # My PhD work
-## author: Robert DeNiro
+## author: Katerina
